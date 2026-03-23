@@ -3,15 +3,15 @@
 
   // Patterns to identify AI-generated overview sections in search results, across multiple languages
   const AI_OVERVIEW_PATTERNS = [
+    /Přehled od AI/i, // cz
     /übersicht mit ki/i, // de
     /ai overview/i, // en
-    /prezentare generală generată de ai/i, // ro
+    /Vista creada con IA/i, // es
     /AI による概要/, // ja
+    /AI-overzicht/i, // nl
+    /prezentare generală generată de ai/i, // ro
     /Обзор от ИИ/, // ru
     /AI 摘要/, // zh-TW
-    /AI-overzicht/i, // nl
-    /Vista creada con IA/i, // es
-    /Přehled od AI/i, // cz
   ];
 
   const CSS_VALUES = {
